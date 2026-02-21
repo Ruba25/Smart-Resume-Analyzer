@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Resume Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 Smart Resume Analyzer</h1>
+            <p class="subtitle">AI-Powered Resume Analysis & Job Matching</p>
+        </header>
+
+        <main>
+            <section class="features-section">
+                <h2>### 4. Smart Resume Analyzer</h2>
+                <div class="features">
+                    <div class="feature-card">
+                        <h3>📄 Resume Parsing</h3>
+                        <p>Automatically extract structured data from resumes</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>🎯 Skill Extraction</h3>
+                        <p>Identify and categorize technical and soft skills</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>💼 Job Matching</h3>
+                        <p>Match candidates with relevant job opportunities</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tech-section">
+                <h3>**Tech**: Amplify + Textract + Comprehend</h3>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <span class="tech-icon">☁️</span>
+                        <h4>AWS Amplify</h4>
+                        <p>Full-stack development platform</p>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-icon">📝</span>
+                        <h4>AWS Textract</h4>
+                        <p>Document text extraction</p>
+                    </div>
+                    <div class="tech-item">
+                        <span class="tech-icon">🧠</span>
+                        <h4>AWS Comprehend</h4>
+                        <p>Natural language processing</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="upload-section">
+                <h2>Upload Resume</h2>
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="fileInput" accept=".pdf,.doc,.docx" hidden>
+                    <div class="upload-content">
+                        <span class="upload-icon">📤</span>
+                        <p>Drag & drop your resume here or click to browse</p>
+                        <p class="file-formats">Supported formats: PDF, DOC, DOCX</p>
+                    </div>
+                </div>
+                <button id="analyzeBtn" class="analyze-btn" disabled>Analyze Resume</button>
+            </section>
+
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h2>Analysis Results</h2>
+                
+                <div class="result-card">
+                    <h3>📊 Extracted Information</h3>
+                    <div id="extractedInfo" class="info-content">
+                        <div class="info-item">
+                            <strong>Name:</strong> <span id="candidateName">-</span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Email:</strong> <span id="candidateEmail">-</span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Phone:</strong> <span id="candidatePhone">-</span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Experience:</strong> <span id="candidateExp">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <h3>🎯 Identified Skills</h3>
+                    <div id="skillsList" class="skills-container">
+                        <!-- Skills will be dynamically added here -->
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <h3>💼 Job Matches</h3>
+                    <div id="jobMatches" class="jobs-container">
+                        <!-- Job matches will be dynamically added here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Smart Resume Analyzer | Powered by AWS AI Services</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

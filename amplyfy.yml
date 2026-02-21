@@ -1,0 +1,37 @@
+---
+version: 1
+
+# Smart Resume Analyzer - AWS Amplify Build Configuration
+
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - echo "Installing dependencies..."
+        - npm install -g aws-sdk
+        - echo "Configuring AWS services..."
+    build:
+      commands:
+        - echo "Building Smart Resume Analyzer..."
+        - echo "Configuring AWS Textract integration..."
+        - echo "Configuring AWS Comprehend integration..."
+        - echo "Build completed successfully!"
+
+  artifacts:
+    baseDirectory: /
+    files:
+      - '**/*'
+      - index.html
+      - styles.css
+      - script.js
+      - README.md
+
+  cache:
+    paths:
+      - node_modules/**/*
+
+# Environment variables (set these in Amplify Console)
+# AWS_TEXTRACT_REGION
+# AWS_COMPREHEND_REGION
+# AWS_ACCESS_KEY_ID (stored securely)
+# AWS_SECRET_ACCESS_KEY (stored securely)
